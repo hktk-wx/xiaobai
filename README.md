@@ -1,6 +1,8 @@
 # 小白讲解助手
 
 一个对新手友好的浏览器小工具：看技术文档遇到不懂的词或段落，选中点一下，右边就用大白话讲给你听，还能接着问、做选择题。
+<img width="1904" height="940" alt="image" src="https://github.com/user-attachments/assets/4a24bccd-1956-4899-9914-18512749fa15" />
+
 
 ## 能干嘛
 
